@@ -20,6 +20,8 @@ nav_order: 4
 
 - **Medhalakshmi Acharya** (current)
 - **[Zejin Gao](https://scholar.google.com/citations?user=8N3uJ-sAAAAJ&hl=en)** (current)
+- **[Bo-yu Chen](https://scholar.google.com/citations?user=A38l73YAAAAJ&hl=en)**
+    (Graduation: December, 2026)
 - **[Yujie Chen](https://scholar.google.com/citations?user=kqUsECcAAAAJ&hl=en)** (Graduation: August, 2026)
 - **[Jorge Lor&iacute;a](https://loriaj.github.io)** (Graduation: May, 2024)
 - **[Ksheera Sagar](https://scholar.google.com/citations?user=TR8u76IAAAAJ&hl=en)** (Graduation: May, 2023)
